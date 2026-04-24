@@ -1,0 +1,17 @@
+# Ignore the dataset folders (large files)
+banana_classification/
+test/
+train/
+valid/
+
+# Ignore saved model files (often too large for GitHub)
+*.keras
+*.h5
+
+# Ignore logs
+logs/
+
+# Ignore system and IDE files
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
